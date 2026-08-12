@@ -1,7 +1,6 @@
 package org.example;
 
 
-import java.util.Arrays;
 import java.util.Scanner;
 
 class Main {
@@ -58,18 +57,6 @@ class Main {
 
     }
 
-    public static String easyPassword() {
-        String letters = "abcdefghijklmnopqrstuvwxyz";
-        String result = "";
-
-        for (int i = 0; i < 8; i++) {
-            int index = (int) (Math.random() * letters.length());
-            result += letters.charAt(index);
-        }
-        return result;
-
-
-    }
 
     public static String generatePassword(int length, String complexity) {
 
